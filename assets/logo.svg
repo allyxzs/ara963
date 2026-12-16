@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240">
+  <rect width="240" height="240" rx="28" fill="#22302c"/>
+  <rect x="22" y="82" width="196" height="76" rx="8" fill="#fdf6ea" stroke="#b9a888" stroke-width="2"/>
+  <rect x="22" y="82" width="46" height="76" fill="#e8dcc4"/>
+  <circle cx="142" cy="120" r="32" fill="#f3d9de" stroke="#b98a94" stroke-width="2"/>
+  <g stroke="#2b1620" stroke-width="2.4" stroke-linecap="round">
+    <path d="M142 120 L122 102 L112 106"/><path d="M142 120 L128 138 L118 140"/>
+    <path d="M142 120 L160 104 L170 108"/><path d="M142 120 L162 134 L172 132"/>
+    <path d="M142 120 L142 96 L136 88"/>
+  </g>
+  <circle cx="142" cy="120" r="11" fill="#7b1e3b"/>
+  <circle cx="142" cy="120" r="4" fill="#fbeef0"/>
+  <text x="45" y="126" font-family="Georgia,serif" font-size="17" fill="#5b4a2f" text-anchor="middle">963</text>
+  <text x="120" y="202" font-family="Georgia,serif" font-size="15" fill="#e9dcc0" text-anchor="middle">Neurociência Computacional</text>
+</svg>

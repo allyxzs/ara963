@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="540" viewBox="0 0 920 540">
+<rect width="920" height="540" fill="#f3e9dc"/>
+<rect x="18" y="18" width="884" height="504" rx="10" fill="#fdf6ea" stroke="#b9a888" stroke-width="2"/>
+<rect x="18" y="18" width="150" height="504" fill="#e8dcc4"/>
+<text x="93" y="270" font-family="Georgia,serif" font-size="19" fill="#5b4a2f" text-anchor="middle" transform="rotate(-90 93 270)">ARA 963 · lâmina nº 963</text>
+<text x="520" y="52" font-family="Georgia,serif" font-size="24" fill="#3d2c1e" text-anchor="middle">Atividade da rede de brinquedo (simulação rotulada)</text>
+<text x="520" y="76" font-family="Georgia,serif" font-style="italic" font-size="14" fill="#7a6448" text-anchor="middle">tanh por passo · eta=0.12 · disparo acima de 0,50</text>
+<line x1="80.0" y1="450.0" x2="700.0" y2="450.0" stroke="#ddd0b8" stroke-width="1"/>
+<text x="72.0" y="454.0" font-family="monospace" font-size="12" fill="#7a6448" text-anchor="end">-1.0</text>
+<line x1="80.0" y1="360.0" x2="700.0" y2="360.0" stroke="#ddd0b8" stroke-width="1"/>
+<text x="72.0" y="364.0" font-family="monospace" font-size="12" fill="#7a6448" text-anchor="end">-0.5</text>
+<line x1="80.0" y1="270.0" x2="700.0" y2="270.0" stroke="#ddd0b8" stroke-width="1"/>
+<text x="72.0" y="274.0" font-family="monospace" font-size="12" fill="#7a6448" text-anchor="end">0.0</text>
+<line x1="80.0" y1="180.0" x2="700.0" y2="180.0" stroke="#b03a5b" stroke-width="1" stroke-dasharray="6 4"/>
+<text x="72.0" y="184.0" font-family="monospace" font-size="12" fill="#7a6448" text-anchor="end">0.5</text>
+<line x1="80.0" y1="90.0" x2="700.0" y2="90.0" stroke="#ddd0b8" stroke-width="1"/>
+<text x="72.0" y="94.0" font-family="monospace" font-size="12" fill="#7a6448" text-anchor="end">1.0</text>
+<text x="80.0" y="472.0" font-family="monospace" font-size="12" fill="#7a6448" text-anchor="middle">1</text>
+<text x="168.6" y="472.0" font-family="monospace" font-size="12" fill="#7a6448" text-anchor="middle">2</text>
+<text x="257.1" y="472.0" font-family="monospace" font-size="12" fill="#7a6448" text-anchor="middle">3</text>
+<text x="345.7" y="472.0" font-family="monospace" font-size="12" fill="#7a6448" text-anchor="middle">4</text>
+<text x="434.3" y="472.0" font-family="monospace" font-size="12" fill="#7a6448" text-anchor="middle">5</text>
+<text x="522.9" y="472.0" font-family="monospace" font-size="12" fill="#7a6448" text-anchor="middle">6</text>
+<text x="611.4" y="472.0" font-family="monospace" font-size="12" fill="#7a6448" text-anchor="middle">7</text>
+<text x="700.0" y="472.0" font-family="monospace" font-size="12" fill="#7a6448" text-anchor="middle">8</text>
+<text x="390.0" y="494.0" font-family="Georgia,serif" font-size="13" fill="#5b4a2f" text-anchor="middle">passo</text>
+<polyline points="80.0,141.1 168.6,141.1 257.1,150.5 345.7,270.0 434.3,141.1 522.9,141.1 611.4,366.7 700.0,141.1" fill="none" stroke="#7b1e3b" stroke-width="2.6"/>
+<circle cx="80.0" cy="141.1" r="5.0" fill="#7b1e3b"/>
+<circle cx="168.6" cy="141.1" r="5.0" fill="#7b1e3b"/>
+<circle cx="257.1" cy="150.5" r="5.0" fill="#7b1e3b"/>
+<circle cx="345.7" cy="270.0" r="3.0" fill="#7b1e3b"/>
+<circle cx="434.3" cy="141.1" r="5.0" fill="#7b1e3b"/>
+<circle cx="522.9" cy="141.1" r="5.0" fill="#7b1e3b"/>
+<circle cx="611.4" cy="366.7" r="3.0" fill="#7b1e3b"/>
+<circle cx="700.0" cy="141.1" r="5.0" fill="#7b1e3b"/>
+<line x1="722" y1="120.0" x2="752" y2="120.0" stroke="#7b1e3b" stroke-width="3"/>
+<text x="760" y="125.0" font-family="Georgia,serif" font-size="15" fill="#3d2c1e">Retina (6 disparos)</text>
+<polyline points="80.0,270.0 168.6,164.7 257.1,150.1 345.7,174.4 434.3,270.0 522.9,157.6 611.4,165.0 700.0,318.7" fill="none" stroke="#b03a5b" stroke-width="2.6"/>
+<circle cx="80.0" cy="270.0" r="3.0" fill="#b03a5b"/>
+<circle cx="168.6" cy="164.7" r="5.0" fill="#b03a5b"/>
+<circle cx="257.1" cy="150.1" r="5.0" fill="#b03a5b"/>
+<circle cx="345.7" cy="174.4" r="5.0" fill="#b03a5b"/>
+<circle cx="434.3" cy="270.0" r="3.0" fill="#b03a5b"/>
+<circle cx="522.9" cy="157.6" r="5.0" fill="#b03a5b"/>
+<circle cx="611.4" cy="165.0" r="5.0" fill="#b03a5b"/>
+<circle cx="700.0" cy="318.7" r="3.0" fill="#b03a5b"/>
+<line x1="722" y1="154.0" x2="752" y2="154.0" stroke="#b03a5b" stroke-width="3"/>
+<text x="760" y="159.0" font-family="Georgia,serif" font-size="15" fill="#3d2c1e">V1 (5 disparos)</text>
+<polyline points="80.0,270.0 168.6,270.0 257.1,188.2 345.7,187.5 434.3,187.6 522.9,239.6 611.4,179.4 700.0,159.8" fill="none" stroke="#d97742" stroke-width="2.6"/>
+<circle cx="80.0" cy="270.0" r="3.0" fill="#d97742"/>
+<circle cx="168.6" cy="270.0" r="3.0" fill="#d97742"/>
+<circle cx="257.1" cy="188.2" r="3.0" fill="#d97742"/>
+<circle cx="345.7" cy="187.5" r="3.0" fill="#d97742"/>
+<circle cx="434.3" cy="187.6" r="3.0" fill="#d97742"/>
+<circle cx="522.9" cy="239.6" r="3.0" fill="#d97742"/>
+<circle cx="611.4" cy="179.4" r="5.0" fill="#d97742"/>
+<circle cx="700.0" cy="159.8" r="5.0" fill="#d97742"/>
+<line x1="722" y1="188.0" x2="752" y2="188.0" stroke="#d97742" stroke-width="3"/>
+<text x="760" y="193.0" font-family="Georgia,serif" font-size="15" fill="#3d2c1e">V2 (2 disparos)</text>
+<polyline points="80.0,270.0 168.6,262.9 257.1,240.8 345.7,169.9 434.3,173.2 522.9,174.0 611.4,188.8 700.0,140.0" fill="none" stroke="#2e6f6a" stroke-width="2.6"/>
+<circle cx="80.0" cy="270.0" r="3.0" fill="#2e6f6a"/>
+<circle cx="168.6" cy="262.9" r="3.0" fill="#2e6f6a"/>
+<circle cx="257.1" cy="240.8" r="3.0" fill="#2e6f6a"/>
+<circle cx="345.7" cy="169.9" r="5.0" fill="#2e6f6a"/>
+<circle cx="434.3" cy="173.2" r="5.0" fill="#2e6f6a"/>
+<circle cx="522.9" cy="174.0" r="5.0" fill="#2e6f6a"/>
+<circle cx="611.4" cy="188.8" r="3.0" fill="#2e6f6a"/>
+<circle cx="700.0" cy="140.0" r="5.0" fill="#2e6f6a"/>
+<line x1="722" y1="222.0" x2="752" y2="222.0" stroke="#2e6f6a" stroke-width="3"/>
+<text x="760" y="227.0" font-family="Georgia,serif" font-size="15" fill="#3d2c1e">Hipocampo (4 disparos)</text>
+<polyline points="80.0,234.5 168.6,217.6 257.1,217.6 345.7,244.7 434.3,210.2 522.9,193.6 611.4,295.4 700.0,191.6" fill="none" stroke="#8a5a2b" stroke-width="2.6"/>
+<circle cx="80.0" cy="234.5" r="3.0" fill="#8a5a2b"/>
+<circle cx="168.6" cy="217.6" r="3.0" fill="#8a5a2b"/>
+<circle cx="257.1" cy="217.6" r="3.0" fill="#8a5a2b"/>
+<circle cx="345.7" cy="244.7" r="3.0" fill="#8a5a2b"/>
+<circle cx="434.3" cy="210.2" r="3.0" fill="#8a5a2b"/>
+<circle cx="522.9" cy="193.6" r="3.0" fill="#8a5a2b"/>
+<circle cx="611.4" cy="295.4" r="3.0" fill="#8a5a2b"/>
+<circle cx="700.0" cy="191.6" r="3.0" fill="#8a5a2b"/>
+<line x1="722" y1="256.0" x2="752" y2="256.0" stroke="#8a5a2b" stroke-width="3"/>
+<text x="760" y="261.0" font-family="Georgia,serif" font-size="15" fill="#3d2c1e">Amígdala (0 disparos)</text>
+<polyline points="80.0,270.0 168.6,257.6 257.1,231.5 345.7,177.5 434.3,219.1 522.9,192.0 611.4,159.2 700.0,205.7" fill="none" stroke="#33415c" stroke-width="2.6"/>
+<circle cx="80.0" cy="270.0" r="3.0" fill="#33415c"/>
+<circle cx="168.6" cy="257.6" r="3.0" fill="#33415c"/>
+<circle cx="257.1" cy="231.5" r="3.0" fill="#33415c"/>
+<circle cx="345.7" cy="177.5" r="5.0" fill="#33415c"/>
+<circle cx="434.3" cy="219.1" r="3.0" fill="#33415c"/>
+<circle cx="522.9" cy="192.0" r="3.0" fill="#33415c"/>
+<circle cx="611.4" cy="159.2" r="5.0" fill="#33415c"/>
+<circle cx="700.0" cy="205.7" r="3.0" fill="#33415c"/>
+<line x1="722" y1="290.0" x2="752" y2="290.0" stroke="#33415c" stroke-width="3"/>
+<text x="760" y="295.0" font-family="Georgia,serif" font-size="15" fill="#3d2c1e">Pré-frontal (2 disparos)</text>
+<text x="520" y="522" font-family="monospace" font-size="11" fill="#97835f" text-anchor="middle">modelo didático determinístico · não é um cérebro · 127.0.0.1:9630</text>
+</svg>
