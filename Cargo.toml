@@ -1,0 +1,18 @@
+[package]
+name = "ara963"
+version = "1.0.0"
+edition = "2021"
+description = "ARA 963 Neurociência Computacional — rede neural de brinquedo com plasticidade de Hebb simulada e rotulada, local, sem crates externas"
+license = "MIT"
+
+[lib]
+name = "ara963"
+path = "src/lib.rs"
+
+[[bin]]
+name = "ara963"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
+debug = false
